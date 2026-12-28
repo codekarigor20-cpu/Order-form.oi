@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --font-bn: "Hind Siliguri", "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-brand-green: #037204;
+  --color-brand-green-hover: #025c03;
+  --color-checkout-bg: #ebebeb;
+  --color-checkout-border: #df8296;
+  --color-cod-surface: #f5f5f5;
+  --color-cod-note: #e8e8e8;
+}
+
+@layer base {
+  body {
+    background-color: #ebebeb;
+    color: #222222;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}

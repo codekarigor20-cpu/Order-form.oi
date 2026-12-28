@@ -1,0 +1,6 @@
+{
+  "name": "আমন ধানের লাল চাল — অর্ডার ফর্ম",
+  "description": "Cash on delivery checkout order form for Aman Dhaner Lal Chal (natural red rice).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
